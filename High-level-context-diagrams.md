@@ -15,6 +15,22 @@ Description and functionalities:
 * After logging in the website, the user can navigate to their profile page to view all related information and edit them if required.
 * If the user wants to remove themselves from MediLink, then they have the option to delete their account in their profile page.
 
+User Stories:
+
+* As patient, I want to create an account so that I can access the website to connect with health professionals
+* As doctor, I want to create an account so that I can access website to provide my services to patients.
+* As a hospital administrator, I want to create an account so that I can access the website to manage bookings for a hospital.
+* As website administrator, I want to add another administrator so that the new user has increased privileges over the website functionality.
+* As a user, I want to be able to log into the website so that I can exist my existing account using my credentials.
+* As a user, I want to recover my login credentials so that I can access my account even after losing my credentials.
+* As a doctor, I want to be able to view and edit my account information so that I can keep it updated based on my current state.
+* As a hospital admin, I want to be able to view and edit my account details to keep it updated based on my current status.
+* As patient, I want to view and edit my account details page so that I can view my account and update it based on my current status.
+* As website administrator, I want to view and edit my account details so that I can keep it updated with my current status.
+* As user, I want to be able to delete my account so that I can remove my details from this website.
+
+
+
 ### **Searching and filtering Hospitals:**
 User Personas - Patients, Doctors, Hospital Administrators, Website Admins
 
