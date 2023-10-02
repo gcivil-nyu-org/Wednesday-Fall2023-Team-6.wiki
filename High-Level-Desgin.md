@@ -4,5 +4,7 @@
 # View and Book Appointments
 # Chat Functionality Between a Doctor and a User
 # Review Doctors and Hospitals
+![UML](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-6/assets/40134985/56beb4f0-4bf5-416b-bf59-d423d206da5f)
+
 
 
