@@ -1,4 +1,6 @@
 # Account Management
+![Registration ](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-6/assets/143414628/eece5576-6575-422d-abb7-9dd03a56eb3f)
+![Login ](https://github.com/gcivil-nyu-org/Wednesday-Fall2023-Team-6/assets/143414628/b59b33a0-35b7-43da-a1c0-c94077409e29)
 # Searching and Filtering for Hospitals / Doctors
 ![](https://github.com/Hao-191/EasyRun/blob/main/searching%20and%20filtering.drawio.png)
 # Manage and Book Appointments
