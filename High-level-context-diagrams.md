@@ -39,6 +39,16 @@ Description and functionalities:
 * The list of hospitals are displayed on a new page with a summary card for each item including information like rating, location, summary, doctors, etc.
 * Upon clicking on the hospital card, the user is navigated to another page displaying additional details of the hospital including user reviews and a list of doctors associated with this hospital.
 
+User Stories:
+
+* As a user, I want to view the details of the hospital so that I can get the information I need for that hospital.
+* As a user, I want to view the list of all hospitals in MediLink so that I can get their summary.
+* As a user, I want to view a popup with the contact details of the hospital on their respective list page so that I can contact them.
+* As a user, I want to enter my search for a hospital on the home page so that I can be presented with their list.
+* As user, I want to view the google map view of a location so that I can plan my hospital visit better.
+
+
+
 ### **Searching and filtering Doctors:**
 User Personas - Patients, Doctors, Hospital Administrators, Website Admins
 
@@ -46,6 +56,16 @@ Description and functionalities:
 * Any user (even the ones not logged in) can view the list of doctors based on a set of filters, like specialization, that can be chosen through selecting options in the filter pane.
 * The list of doctors are displayed on a new page with a summary card for each item including information like rating, location, summary, specializations, etc.
 * Upon clicking on any card, the user is navigated to another page displaying additional details of the doctor including user reviews and the various health centers that they are associated with.
+
+User Stories:
+
+* As a user, I want to view the details of the doctor so that I can get the information I need for that doctor
+* As a user, I want to view the list of all doctors in MediLink so that I can get their summary.
+* As a user, I want to view a popup with the contact details of the doctor on their respective list page so that I can contact them.
+* As a user, I want to enter my search for a doctor on the home page so that I can be presented with their list.
+* As user, I want to view the google map view of a location so that I can plan my doctor visit better.
+
+
 
 ### **Manage Hospital Bookings:**
 User Personas - Patients, Hospital Administrators
@@ -55,6 +75,18 @@ Description and functionalities:
 * Patients and Hospital admins can update the appointment after confirmation from the other party in case the circumstances call for it.
 * If the user or the hospital administrator cannot commit to the appointment, then they can cancel it. This would also let the other party know that it is canceled.
 
+User Stories:
+
+* As a patient, I want to be able to view the hospital booking window so that I can enter my appointment details.
+* As a patient, I want <to submit a hospital booking request after entering my details so that I can visit the hospital.
+* As a patient, I want to view the 'doctor visit' booking window when no doctor is associated with that hospital so that I can enter my appointment details.
+* As a patient, I want to submit a doctor visit request in a hospital that has no existing appointments so that I can visit a doctor in that hospital
+* As a hospital admin, I want to approve/reject an onsite appointment so that I can update the appointment in my schedule.
+* As a patient/hospital admin, I want to view the list of onsite appointments so that I can keep track of my appointment history.
+* As patient/hospital admin, I want to cancel my onsite appointments so that I can notify the other party regarding the change in plan.
+
+
+
 ### **Manage Online Consultations:**
 User Personas - Patients, Doctors
 
@@ -62,6 +94,18 @@ Description and functionalities:
 * Patients can book appointments with a doctor of their choice so that they can have consultations online. The appointment window will include all the details necessary for both parties to get a summary of the issue.
 * Patients and doctors can update their appointment after confirmation from the other party in case the circumstances call for it.
 * If the user or the doctor cannot commit to the appointment, then they can cancel it. This would also let the other party know that it is canceled.
+
+User Stories:
+
+* As a patient, I want to be able to view the consultation booking window so that I can enter my consultation details.
+* As a patient, I want to submit a consultation request after entering my details so that I can meet with the doctor online.
+* As a patient, I want to submit an online consultation request with a doctor that has no existing appointments so that I can chat with the doctor online
+* As a patient, I want to view the 'online consultation' appointment window so that I can enter my consultation details
+* As a doctor, I want to approve/reject an online consultation so that I can update the appointment in my schedule.
+* As patient/doctor, I want to cancel my online consultation so that I can notify the other party regarding the change in plan.
+* As a patient/doctor, I want to view the list of online consultations so that I can keep track of my appointment history.
+
+
 
 ### **Manage Chats for Online Consultations**
 User Personas - Patients, Doctors
@@ -74,6 +118,16 @@ Description and functionalities
 * Description and functionalities
 * Patients can give a rating and write a review/suggestion about a hospital or a doctor based on their appointment with them.
 * Users can also reply to other reviews to include their own experiences.
+
+User Stories:
+* As a patient, I want to view all the messages from a particular chat so that I can review the online consultation.
+* As a user, I want to see the most recent reviews for a hospital so that I can see how people feel about the medical institution.
+* As a patient, I want to add a hospital review so that I can share my experience with other patients.
+* As a user, I want to see the most recent reviews for a doctor so that I can see how people feel about the medical professional.
+* As a user, I want to see the correct average rating and the most recent review on the doctor/hospital card so that I can get a summary without having to look inside.
+* As a user, I want to see a summary of reviews on the home page so that I get an idea of whats going around me in the health space.
+
+
 
 # User Personas:
 
